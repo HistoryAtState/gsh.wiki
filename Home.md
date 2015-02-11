@@ -1,4 +1,4 @@
-Welcome to the gsh wiki!
+Welcome to the geospatial history project wiki!
 
 System Setup
 - Install [oXygen XML Editor](http://www.oxygenxml.com/download.html)
